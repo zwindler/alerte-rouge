@@ -32,6 +32,8 @@ ESP32 ──────────── Button
 - Place as close to the ring as possible, not to the ESP
 - Absorbs current spikes (prevents random resets)
 
+![](../images/wiring.jpg)
+
 **Button**
 - Between **3.3V** and **GPIO16**
 - **10kΩ** resistor from GPIO16 to **GND** (pull-down)

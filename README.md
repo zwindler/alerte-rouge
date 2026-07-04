@@ -2,6 +2,8 @@
 
 **Connected beacon** - an ESP32 + NeoPixel ring that lights up with alert patterns, driven by Prometheus/Alertmanager or any webhook.
 
+![](images/alerte-rouge.png)
+
 This project is inspired by the Blinky product from [ENIX](https://enix.io/fr/), which is no longer maintained. Thanks for their awesome idea.
 
 The enclosure (base + dome cap) is **3D printable** without supports. The firmware is **open source** MicroPython. Everything is in this repository.

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.bin
+token.json
+credentials.json
+*gcal*.json
+config.json
+firmware/webrepl_cfg.py
+.DS_Store
+.venv/
+.venv-test/
+venv/
